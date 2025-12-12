@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M60,10 A50,50 0 1,1 60,110 A50,50 0 1,1 60,10 Z" />
+
+    <!-- Money Symbol $ -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,30 L60,90 M50,40 Q50,35 55,35 L65,35 Q70,35 70,40 Q70,45 65,45 L55,45 Q50,45 50,50 Q50,55 55,55 L65,55 Q70,55 70,60 Q70,65 65,65 L55,65 Q50,65 50,70 L70,70"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+
+    <!-- Coin Stack Left -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M35,55 A8,3 0 1,0 35,61 A8,3 0 1,0 35,55 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M27,55 L27,58 Q27,60 35,60 Q43,60 43,58 L43,55" />
+
+    <!-- Coin Stack Right -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M85,65 A8,3 0 1,0 85,71 A8,3 0 1,0 85,65 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M77,65 L77,68 Q77,70 85,70 Q93,70 93,68 L93,65" />
+
+</vector>
